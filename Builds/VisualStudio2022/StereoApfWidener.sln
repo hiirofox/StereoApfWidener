@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio Version 17
+
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "StereoApfWidener - Standalone Plugin", "StereoApfWidener_StandalonePlugin.vcxproj", "{8D96616F-4551-08A2-63F7-E3B398F846B2}"
+	ProjectSection(ProjectDependencies) = postProject
+		{384B414D-4AFA-D319-FC58-F3078FA30782} = {384B414D-4AFA-D319-FC58-F3078FA30782}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "StereoApfWidener - VST3", "StereoApfWidener_VST3.vcxproj", "{1E0B8E27-427E-D3AB-581C-3FF429BE1328}"
+	ProjectSection(ProjectDependencies) = postProject
+		{384B414D-4AFA-D319-FC58-F3078FA30782} = {384B414D-4AFA-D319-FC58-F3078FA30782}
+		{4B14A286-0C93-D2DB-2BD8-105AE5B18AD4} = {4B14A286-0C93-D2DB-2BD8-105AE5B18AD4}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "StereoApfWidener - Shared Code", "StereoApfWidener_SharedCode.vcxproj", "{384B414D-4AFA-D319-FC58-F3078FA30782}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "StereoApfWidener - VST3 Manifest Helper", "StereoApfWidener_VST3ManifestHelper.vcxproj", "{4B14A286-0C93-D2DB-2BD8-105AE5B18AD4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1E0B8E27-427E-D3AB-581C-3FF429BE1328}.Debug|x64.ActiveCfg = Debug|x64
+		{1E0B8E27-427E-D3AB-581C-3FF429BE1328}.Debug|x64.Build.0 = Debug|x64
+		{1E0B8E27-427E-D3AB-581C-3FF429BE1328}.Release|x64.ActiveCfg = Release|x64
+		{1E0B8E27-427E-D3AB-581C-3FF429BE1328}.Release|x64.Build.0 = Release|x64
+		{8D96616F-4551-08A2-63F7-E3B398F846B2}.Debug|x64.ActiveCfg = Debug|x64
+		{8D96616F-4551-08A2-63F7-E3B398F846B2}.Debug|x64.Build.0 = Debug|x64
+		{8D96616F-4551-08A2-63F7-E3B398F846B2}.Release|x64.ActiveCfg = Release|x64
+		{8D96616F-4551-08A2-63F7-E3B398F846B2}.Release|x64.Build.0 = Release|x64
+		{384B414D-4AFA-D319-FC58-F3078FA30782}.Debug|x64.ActiveCfg = Debug|x64
+		{384B414D-4AFA-D319-FC58-F3078FA30782}.Debug|x64.Build.0 = Debug|x64
+		{384B414D-4AFA-D319-FC58-F3078FA30782}.Release|x64.ActiveCfg = Release|x64
+		{384B414D-4AFA-D319-FC58-F3078FA30782}.Release|x64.Build.0 = Release|x64
+		{4B14A286-0C93-D2DB-2BD8-105AE5B18AD4}.Debug|x64.ActiveCfg = Debug|x64
+		{4B14A286-0C93-D2DB-2BD8-105AE5B18AD4}.Debug|x64.Build.0 = Debug|x64
+		{4B14A286-0C93-D2DB-2BD8-105AE5B18AD4}.Release|x64.ActiveCfg = Release|x64
+		{4B14A286-0C93-D2DB-2BD8-105AE5B18AD4}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
